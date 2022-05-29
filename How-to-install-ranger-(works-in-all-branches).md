@@ -2,7 +2,7 @@
 
 This guide will take you through the steps to install & run this bot. This guide assumes that you have already have NodeJS installed.
 
-# Step 1: Download the repo
+# Download the repo
 
 |Preferably you should run your discord bot on a system that can stay on 24/7. A raspberry pi 4 should be efficient. It is recommended to run the bot on a Linux server.|  |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|

@@ -19,9 +19,11 @@ If you want the Bare Bones version do
 Once you have cloned the repository go ahead and go into that folder.
 Depending on the system your using the steps to take can be different but the command is still the same.
 
-All of the packages that are need are already listed in the package.json & package-lock.json files all you need to type is `npm install` and all of the dependencies will then be installed.
+All of the packages that are need are already listed in the package.json & package-lock.json files all you need to type is 
+`npm install` and all of the dependencies will then be installed.
 
-However, since this bot uses Typescript we need ts-node which has to be installed as a global package: `npm install -g ts-node`
+However, since this bot uses Typescript we need ts-node which has to be installed as a global package: 
+`npm install -g ts-node`
 
 ## Configuration
 
